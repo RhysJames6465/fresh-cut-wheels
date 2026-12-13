@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresh Cut Wheels | Alloy wheel repair, Ingleburn</title>
+<meta name="description" content="Wheel and rim repair, wheel straightening and cracked wheel repair in Ingleburn, Sydney. Call 0410 553 430.">
+<!-- Pitch preview: keep noindex until the client approves the site -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="apple-touch-icon" href="assets/brand/favicon-180.png">
+<link rel="preload" as="image" href="assets/images/hero-poster.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script>document.documentElement.className = 'js';</script>
+<style>
+:root{
+  --bg:#0b0c0e; --card:#14161a; --text:#f2f3f5; --muted:#8d949e; --body:#b9bec6;
+  --accent:#2f6ea5; --accent-text:#6ea6d8; --accent-light:rgba(47,110,165,.08); --border:rgba(255,255,255,.12);
+  --ease:all .4s cubic-bezier(.16,1,.3,1);
+  --gutter:clamp(20px,5vw,80px);
+  --nav:88px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:var(--nav)}
+body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent-text);outline-offset:4px}
+.skip{position:fixed;left:16px;top:-80px;z-index:60;background:#fff;color:#111;padding:10px 16px}
+.skip:focus{top:16px}
+.noise{position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* navigation */
+.nav{position:fixed;inset:0 0 auto;z-index:30;height:var(--nav);padding:0 var(--gutter);display:flex;align-items:center;gap:32px;background:#0b0c0e;border-bottom:1px solid transparent;transition:var(--ease)}
+.nav.solid,.nav.open{border-color:var(--border)}
+.brand{display:block;flex:none;line-height:0}
+.brand img{height:64px;width:auto}
+.links{display:flex;gap:28px;margin-left:auto;font-size:1rem}
+.links a{text-decoration:none;color:var(--text);padding:10px 0}
+.links a:hover{color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:3px;font-weight:500;text-decoration:none;white-space:nowrap;transition:var(--ease)}
+.btn-main{background:var(--accent);color:#fff}
+.btn-main:hover{background:#3a80bd}
+.btn-line{background:rgba(12,10,8,.7);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-line:hover{border-color:#fff}
+.nav .btn{min-height:44px;padding:0 18px}
+.menu{display:none;flex:none;width:48px;height:48px;margin-right:-12px;padding:0;place-items:center;background:none;border:0;color:var(--text);cursor:pointer}
+.menu path{transition:var(--ease);transform-origin:12px 12px}
+.menu[aria-expanded=true] .l1{transform:translateY(5px) rotate(45deg)}
+.menu[aria-expanded=true] .l2{transform:translateY(-5px) rotate(-45deg)}
+
+/* hero: without JS, or in static mode, this is a normal stacked section */
+.hero{position:relative}
+html:not(.pinned) .hero{padding-top:var(--nav)}
+.media{position:relative;aspect-ratio:16/9;max-height:80vh;width:100%;overflow:hidden;background:#000}
+.media img,.media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.media canvas{position:absolute;left:0;top:0;display:block}
+.beats{padding:48px var(--gutter);display:grid;gap:48px}
+.beat{max-width:40rem}
+.name{display:inline-block;font-size:1.125rem;font-weight:500;color:#fff;margin-bottom:14px;letter-spacing:0;line-height:1.5}
+.head{display:block;text-wrap:balance}
+h1,h2{font-weight:500;line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+h1,.beat h2{font-size:clamp(2.5rem,min(5.6vw,10vh),5.5rem)}
+.beat p{font-size:clamp(1.0625rem,1.35vw,1.25rem);color:#e6e8eb;margin-top:18px}
+.beat .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.model{font:500 1rem/1.5 "JetBrains Mono",ui-monospace,monospace;color:#fff;margin-top:14px}
+.hint,.loader,.model,.shade{display:none}
+
+/* hero: pinned scroll version */
+.pinned .hero{height:740vh}
+.pinned .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000}
+.pinned .media{position:absolute;inset:0;aspect-ratio:auto;max-height:none}
+.pinned .beats{position:absolute;inset:0;padding:0;display:block;pointer-events:none}
+.pinned .beat{position:absolute;left:var(--gutter);top:50%;width:min(40vw,40rem);opacity:0;visibility:hidden;transform:translateY(calc(-50% + 20px));transition:opacity .25s ease,transform .5s cubic-bezier(.16,1,.3,1),visibility 0s .25s}
+.pinned .beat.on{opacity:1;visibility:visible;transform:translateY(-50%);pointer-events:auto;transition:opacity .45s ease .15s,transform .7s cubic-bezier(.16,1,.3,1) .15s,visibility 0s}
+/* no transitions until the page has settled, so nothing flashes on load */
+html:not(.live) .beat,html:not(.live) .shade{transition:none!important}
+/* full-car shots: copy sits on the dark curtain, above the bonnet */
+.pinned .beat.high{top:calc(var(--nav) + clamp(12px,4vh,44px));width:min(46vw,44rem);transform:translateY(20px)}
+.pinned .beat.high.on{transform:none}
+.pinned .high h1,.pinned .high h2{font-size:clamp(2.25rem,min(4.6vw,8vh),4.75rem)}
+.pinned .beat.high p{margin-top:12px}
+.pinned .beat.high .actions{margin-top:20px}
+.pinned h1,.pinned .beat h2,.pinned .model{text-shadow:0 2px 24px rgba(0,0,0,.55)}
+.pinned .beat p.sub{max-width:34rem;text-wrap:balance;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+/* the car name leads, the line about who we work for supports it */
+.pinned .model{display:block;margin:0;font:500 clamp(2.5rem,min(5.6vw,10vh),5.5rem)/1.04 Outfit,system-ui,sans-serif;letter-spacing:-.02em;color:#fff}
+.pinned .model span{display:block;white-space:nowrap}
+.pinned .beat .lead{font-size:clamp(1.25rem,1.9vw,1.75rem);line-height:1.25;letter-spacing:-.005em;margin-top:20px}
+.pinned .lead+.sub{margin-top:8px}
+/* one soft shade on the copy side replaces boxes behind each line */
+.pinned .shade{display:block;position:absolute;inset:0;opacity:0;transition:opacity .6s cubic-bezier(.16,1,.3,1);background:linear-gradient(90deg,rgba(8,9,11,.88) 0,rgba(8,9,11,.8) 22%,rgba(8,9,11,.5) 38%,rgba(8,9,11,.16) 50%,rgba(8,9,11,0) 58%)}
+.pinned .shade.on{opacity:1}
+.pinned .shade.half{opacity:.7}
+.pinned .hint{transition:opacity .4s ease,visibility .4s;position:absolute;left:var(--gutter);bottom:32px;display:inline-flex;align-items:center;gap:10px;font-size:1rem;color:#fff}
+.pinned .hint.off{opacity:0;visibility:hidden}
+.pinned .loader{position:absolute;inset:0;z-index:5;display:grid;place-content:center;justify-items:center;gap:22px;background:var(--bg);transition:opacity .6s cubic-bezier(.16,1,.3,1),visibility .6s}
+.pinned .loader.done{opacity:0;visibility:hidden}
+.loader img{width:min(240px,56vw);height:auto}
+.bar{width:160px;height:2px;background:var(--border)}
+.bar i{display:block;height:100%;background:var(--accent-text);transform:scaleX(0);transform-origin:0 50%}
+
+/* repairs: one screen per clip. Each screen stays pinned while the next one slides over it */
+.repairs{--hold:35vh;position:relative;display:flex;flex-direction:column;gap:var(--hold);background:var(--bg)}
+.repairs::after{content:"";height:0}
+.fix{position:sticky;top:var(--nav);height:calc(100vh - var(--nav));height:calc(100svh - var(--nav));overflow:hidden;background:var(--bg);border-top:1px solid var(--border)}
+.clip,.clip img,.clip video{position:absolute;inset:0;width:100%;height:100%}
+.clip{left:12%;width:88%}
+.clip img,.clip video{object-fit:cover;object-position:var(--x,0%) 50%}
+.clip video{opacity:0;transition:opacity .4s ease}
+.clip video.ready{opacity:1}
+.clip::after{content:"";position:absolute;inset:0 0 0 -2px;background:linear-gradient(90deg,var(--bg) 4px,rgba(11,12,14,.72) 20%,rgba(11,12,14,.35) 36%,rgba(11,12,14,0) 50%)}
+.fix-copy{position:absolute;left:var(--gutter);top:50%;transform:translateY(-50%);width:min(38vw,38rem)}
+.fix h2{font-size:clamp(2.25rem,min(4.8vw,9vh),4.75rem);text-shadow:0 2px 24px rgba(0,0,0,.55)}
+.fix p{margin-top:18px;max-width:30rem;font-size:clamp(1.0625rem,1.35vw,1.25rem);color:#e6e8eb;text-wrap:balance;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.pause{display:none;position:absolute;left:calc(var(--gutter) - 13px);bottom:16px;width:48px;height:48px;padding:0;place-items:center;background:none;border:0;color:#fff;cursor:pointer;opacity:.75;transition:var(--ease)}
+.js .pause{display:grid}
+.pause:hover{opacity:1}
+.pause .go,.off .pause .stop{display:none}
+.off .pause .go{display:block}
+@media (prefers-reduced-motion:reduce){
+  .repairs{--hold:0px}
+  .fix{position:relative;top:0}
+}
+
+/* compact navigation */
+@media (max-width:1080px),(orientation:portrait){
+  .menu{display:grid}
+  .nav{gap:12px}
+  .nav .btn{margin-left:auto}
+  .links{position:absolute;left:0;right:0;top:100%;margin:0;display:grid;gap:0;padding:8px var(--gutter) 24px;background:#0b0c0e;border-bottom:1px solid var(--border);max-height:calc(100vh - var(--nav));max-height:calc(100svh - var(--nav));overflow:auto;visibility:hidden;opacity:0;transform:translateY(-8px);transition:var(--ease)}
+  .links a{padding:14px 0;font-size:1.25rem;border-bottom:1px solid var(--border)}
+  .links a:last-child{border:0}
+  .nav.open .links{visibility:visible;opacity:1;transform:none}
+}
+/* portrait and small screens: wheel above, copy below */
+@media (max-width:760px),(orientation:portrait){
+  :root{--nav:72px}
+  .brand img{height:46px}
+  .pinned .stage{--pic:max(50%,100% - 350px)}
+  .pinned .media{inset:0 0 auto;height:var(--pic)}
+  .pinned .beat,.pinned .beat.high{top:calc(var(--pic) + 20px);transform:translateY(16px);width:auto;right:var(--gutter);max-width:38rem}
+  .pinned .beat.on,.pinned .beat.high.on{transform:none}
+  h1,.beat h2,.pinned .high h1,.pinned .high h2,.pinned .model{font-size:clamp(2.125rem,min(9.4vw,5.6vh),4.25rem)}
+  .pinned .beat .lead{margin-top:14px}
+  .beat p{margin-top:12px}
+  .beat .actions{margin-top:20px}
+  .name{margin-bottom:8px}
+  .pinned .shade{display:none}
+  .pinned .hint{bottom:14px}
+}
+@media (min-width:481px) and (orientation:portrait){
+  .pinned .stage{--pic:max(50%,100% - 430px)}
+}
+@media (max-width:480px){
+  .nav .num{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .beat .actions .btn{padding:0 18px}
+}
+@media (max-width:760px),(orientation:portrait){
+  .clip{left:0;width:100%;bottom:auto;height:max(50%,100% - 236px)}
+  .clip img,.clip video{object-position:var(--mx) 50%}
+  .clip::after{background:linear-gradient(0deg,var(--bg) 0,rgba(11,12,14,0) 22%)}
+  .fix-copy{top:calc(max(50%,100% - 236px) + 12px);transform:none;width:auto;right:var(--gutter);max-width:38rem}
+  .fix h2{font-size:clamp(2rem,min(9.4vw,5.6vh),4.25rem)}
+  .fix p{margin-top:12px}
+  .pause{left:auto;right:8px;bottom:auto;top:8px}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .fix h2{font-size:1.875rem}
+  .fix p{font-size:1rem;margin-top:10px}
+  .pause{bottom:4px}
+  :root{--nav:60px}
+  .brand img{height:44px}
+  .pinned .beat{top:calc(50% + var(--nav) / 2);width:min(44vw,40rem)}
+  .beat p{font-size:1rem;margin-top:10px}
+  .pinned .beat .lead{font-size:1.125rem;margin-top:12px}
+  .beat .actions{margin-top:14px}
+  .name{margin-bottom:4px;font-size:1rem}
+  .beat .btn-line,.pinned .hint{display:none}
+}
+
+/* sections after the hero and repair clips */
+.sec{padding:clamp(72px,11vw,150px) var(--gutter);border-top:1px solid var(--border)}
+.sec h2{font-size:clamp(2.125rem,4.4vw,4rem);max-width:18ch}
+/* lower sections */
+.sec h3{font-weight:500;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+.sec p{color:var(--body);text-wrap:pretty}
+.intro{margin-top:18px;max-width:38rem;font-size:clamp(1.0625rem,1.35vw,1.25rem)}
+.sec ul,.sec ol{list-style:none;padding:0}
+.link{display:inline-block;padding:10px 0;color:var(--text);text-underline-offset:5px;text-decoration-color:var(--accent-text);transition:var(--ease)}
+.link:hover{color:var(--accent-text)}
+
+/* what we repair */
+/* what we repair: slim rows. small photo, text, plain list of signs, one link */
+#services{padding-block:clamp(56px,6vw,96px)}
+#services h2{max-width:none}
+.fixes{margin-top:clamp(28px,3vw,44px);border-bottom:1px solid var(--border)}
+.fixes>li{display:grid;grid-template-columns:120px minmax(0,1.5fr) minmax(0,1fr) auto;grid-template-areas:"img body signs link";align-items:center;column-gap:clamp(20px,3vw,48px);padding:20px 0;border-top:1px solid var(--border)}
+.fixes img{grid-area:img;display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.fix-body{grid-area:body}
+.fixes h3{margin:0 0 6px;font-size:1.375rem}
+.fix-body p{font-size:1rem;line-height:1.55}
+.sec .signs{grid-area:signs;font-size:.9375rem;line-height:1.5;color:var(--body)}
+.signs li+li{margin-top:4px}
+.fixes .step-link{grid-area:link;justify-self:end;align-self:center;margin:0;white-space:nowrap}
+@media (max-width:1100px){
+  .fixes>li{grid-template-columns:120px minmax(0,1fr);grid-template-areas:"img body" "img signs" "img link";grid-template-rows:auto auto 1fr;align-items:start;row-gap:10px}
+  .fixes .step-link{justify-self:start;align-self:start}
+}
+@media (max-width:560px){
+  .fixes>li{grid-template-columns:76px minmax(0,1fr);grid-template-areas:"img body" ". signs" ". link";column-gap:14px}
+  .fixes h3{font-size:1.1875rem}
+}
+/* recent work: 4 x 4, one moving tile in every row */
+.work-top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px}
+.toggle{display:none;align-items:center;gap:10px;min-height:48px;padding:0 18px;background:none;border:1px solid rgba(255,255,255,.4);border-radius:3px;color:var(--text);font:500 1rem/1 Outfit,system-ui,sans-serif;cursor:pointer;transition:var(--ease)}
+.js .toggle{display:inline-flex}
+.toggle:hover{border-color:#fff}
+.grid{margin-top:clamp(32px,4vw,56px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,.7vw,12px)}
+.tile{position:relative;aspect-ratio:1;overflow:hidden;background:var(--card)}
+.tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
+.tile video{opacity:0;transition:opacity .4s ease}
+.tile video.ready{opacity:1}
+.tile figcaption{position:absolute;inset:auto 0 0;padding:44px 16px 12px;color:#fff;line-height:1.3;background:linear-gradient(0deg,rgba(11,12,14,.85),rgba(11,12,14,0))}
+
+/* how it works */
+.steps-head{text-align:center}
+.steps-head h2{margin-inline:auto}
+.track{--p:1;position:relative;height:2px;margin:clamp(40px,4.4vw,68px) 0 clamp(34px,3vw,46px);background:var(--border)}
+.track i{position:absolute;inset:0;background:var(--accent-text);transform-origin:0 50%;transform:scaleX(var(--p))}
+.track svg{position:absolute;top:50%;left:calc(var(--p) * 100%);width:40px;height:40px;transform:translate(-50%,-50%) rotate(calc(var(--p) * 1080deg))}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,28px)}
+@media (max-width:1180px) and (min-width:761px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.steps li{display:flex;flex-direction:column;padding:14px 14px 24px;border:1px solid rgba(110,166,216,.32);border-radius:16px;background:var(--card);transition:var(--ease)}
+.steps li:hover{border-color:var(--accent-text);transform:translateY(-4px)}
+.shot{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:10px}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.shot::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(11,12,14,.88))}
+.shot b{position:absolute;z-index:1;left:14px;bottom:8px;font-size:clamp(3rem,4.4vw,4.25rem);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--accent-text);text-shadow:0 2px 14px rgba(0,0,0,.7)}
+/* step 2: an example text message quote, built in code */
+.chat{container-type:inline-size;display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:10px;background:#0b0c0e}
+.chat::after{display:none}
+.chat-tag{font-size:max(.625rem,3.2cqw);font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;color:#a3aab4}
+.steps .chat .msg{margin:0;max-width:80%;padding:1.8cqw 3.2cqw;border-radius:3.6cqw;font-size:max(.6875rem,4.1cqw);line-height:1.35;background:#23272e;color:#e8eaed}
+.steps .chat .reply{align-self:flex-end;max-width:68%;background:var(--accent);color:#fff}
+.steps h3{margin:22px 8px 8px;font-size:1.5rem}
+.steps p{margin:0 8px}
+.step-link{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin:12px 8px 0;padding:10px 0 6px;font-weight:500;color:var(--text);text-decoration:none;border-bottom:1px solid var(--accent-text);transition:var(--ease)}
+.step-link:hover{color:var(--accent-text)}
+#process .actions{justify-content:center}
+/* cards arrive from the right. how-on: pinned, driven by scroll (wide screens). how-slide: each slides in when seen */
+#process{overflow-x:clip}
+#process.how-on{padding-block:0;height:calc(100vh - var(--nav) + 160vh);height:calc(100svh - var(--nav) + 160svh)}
+.how-on .how-pin{position:sticky;top:var(--nav);height:calc(100vh - var(--nav));height:calc(100svh - var(--nav));display:flex;flex-direction:column;justify-content:center}
+#process.how-on h2{font-size:clamp(2.125rem,3.6vw,3.25rem)}
+#process.how-on .intro{margin-top:8px}
+#process.how-on .track{margin:clamp(22px,3.2vh,44px) 0 clamp(22px,3vh,40px)}
+#process.how-on .shot{aspect-ratio:auto;height:clamp(150px,26vh,300px)}
+#process.how-on .steps li{padding:12px 12px 18px;transition:transform .4s cubic-bezier(.16,1,.3,1),border-color .4s}
+#process.how-on .steps h3{margin:14px 8px 6px;font-size:1.375rem}
+#process.how-on .steps p:not(.msg){font-size:1rem;line-height:1.5}
+#process.how-on .step-link{margin-top:6px}
+#process.how-on .actions{margin-top:clamp(18px,2.8vh,40px)}
+.how-slide .steps li{opacity:0;translate:56px 0;transition:opacity .7s cubic-bezier(.16,1,.3,1),translate .7s cubic-bezier(.16,1,.3,1),transform .4s cubic-bezier(.16,1,.3,1),border-color .4s}
+.how-slide .steps li:nth-child(even){transition-delay:.15s}
+.how-slide .steps li.in{opacity:1;translate:0 0}
+.sec .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(32px,4vw,52px)}
+
+/* reviews */
+.rev-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 48px}
+.rating{display:flex;align-items:center;gap:20px;color:var(--body)}
+.rating b{font-size:clamp(3.5rem,7vw,6rem);font-weight:600;line-height:.9;letter-spacing:-.03em;color:var(--text)}
+.stars{display:block;width:120px;height:24px;color:#e9b949}
+.rating .link{padding:6px 0;text-decoration:none}
+.rating .link svg{vertical-align:-2px;margin-left:4px}
+.reviews{margin-top:clamp(32px,4vw,56px)}
+.reviews blockquote{margin:14px 0 16px;color:#d4d8de;text-wrap:pretty}
+.reviews figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+.reviews figcaption strong{font-weight:600;color:var(--text)}
+.reviews figcaption small{font-size:.9375rem;color:#a3aab4}
+.src{display:flex;align-items:center;gap:6px;margin-left:auto;white-space:nowrap;font-size:.8125rem;color:#a3aab4}
+.reviews .lead{padding-block:clamp(28px,4vw,56px);border-block:1px solid var(--border)}
+.lead .stars{width:150px;height:30px}
+.lead blockquote{max-width:30ch;margin:22px 0 28px;font-size:clamp(1.625rem,3.3vw,3rem);font-weight:300;line-height:1.28;letter-spacing:-.015em;color:var(--text);text-wrap:balance}
+.lead .src{margin-left:12px}
+.more{columns:3 280px;column-gap:clamp(28px,4vw,64px);margin-top:clamp(28px,3.4vw,48px)}
+.more figure{break-inside:avoid;margin-bottom:clamp(28px,3vw,44px)}
+.more .stars{width:90px;height:18px}
+.more blockquote{font-size:1rem;line-height:1.65}
+.more .src{margin-left:0;width:100%}
+@media (max-width:480px){.rating .dot{display:none}.rating .link{display:block;padding:2px 0 0}}
+
+/* Sam and the team */
+
+/* find us */
+.find{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,2.3vw,32px);margin-top:clamp(32px,4vw,56px)}
+.map,.shop,.card{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--card)}
+.map{position:relative;min-height:620px}
+/* Starts 180px above the box: crops Google's own info card and lifts the pin clear of the label */
+.map iframe{position:absolute;left:0;top:-180px;width:100%;height:calc(100% + 180px);border:0;filter:invert(.9) hue-rotate(180deg) saturate(.75) contrast(.92)}
+.map-open{position:absolute;inset:0;width:100%;border:0;background:none;color:var(--text);font:600 .875rem/1 Outfit,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.map-open span{display:inline-block;padding:12px 18px;border-radius:99px;background:rgba(11,12,14,.82)}
+.map-open:focus-visible{outline-offset:-6px}
+.map-id{position:absolute;left:16px;top:16px;max-width:calc(100% - 32px);display:flex;align-items:center;gap:16px;padding:14px 20px 14px 16px;border-radius:10px;background:#0b0c0e}
+.map-id img{display:block;flex:none;width:86px;height:32px}
+.map-id strong{display:block;font-weight:600;line-height:1.3}
+.map-id span{display:block;font-size:1rem;line-height:1.35;color:var(--body)}
+.map-go{position:absolute;left:16px;bottom:40px;display:flex;flex-wrap:wrap;gap:10px;max-width:calc(100% - 32px)}
+.map-go .btn-line{background:#0b0c0e}
+.side{display:grid;grid-template-rows:auto 1fr;gap:clamp(20px,2.3vw,32px)}
+.shop{position:relative;margin:0}
+.shop img{display:block;width:100%;height:auto;aspect-ratio:1510/776;object-fit:cover}
+.shop figcaption{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border-radius:6px;background:rgba(11,12,14,.82);color:var(--text);line-height:1.35}
+.shop svg,.card li>svg{flex:none;color:var(--accent-text)}
+.sec .card{padding:8px clamp(18px,2vw,32px)}
+.card li{display:flex;align-items:center;gap:20px;padding:16px 0;border-top:1px solid var(--border)}
+.card li:first-child{border-top:0}
+.card small{display:block;font-size:1rem;line-height:1.4;color:#a3aab4}
+.card strong{display:block;font-weight:500;font-size:clamp(1.125rem,1.45vw,1.3125rem);line-height:1.35;color:var(--text);overflow-wrap:anywhere}
+.card strong a{display:inline-block;padding:4px 0;text-decoration:none;transition:var(--ease)}
+.card strong a:hover{color:var(--accent-text)}
+.card .soc-row{gap:12px}
+.soc-row .link{margin-left:6px;text-decoration:none;color:var(--body)}
+.soc{display:grid;place-items:center;flex:none;width:48px;height:48px;border:1px solid var(--border);border-radius:50%;color:var(--text);transition:var(--ease)}
+.soc:hover{border-color:var(--accent-text);color:var(--accent-text)}
+
+@media (max-width:1080px){
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tile figcaption{padding:32px 10px 8px;font-size:.9375rem}
+}
+@media (max-width:900px){
+  .find{grid-template-columns:minmax(0,1fr)}
+  .map{min-height:560px}
+}
+@media (max-width:480px){
+  .map-id{gap:12px;padding:12px 14px}
+  .map-id img{width:70px;height:26px}
+  .map-go{right:16px}
+  .map-go .btn{flex:1 1 auto;padding:0 14px}
+  .shop figcaption{left:6px;bottom:6px;gap:4px;padding:2px 8px 2px 4px;font-size:.8125rem}
+  .shop figcaption svg{width:14px;height:14px}
+  .card li{gap:16px}
+}
+/* footer */
+.ft{background:#1a1d22;border-top:1px solid var(--border);padding:clamp(56px,7vw,104px) var(--gutter) 28px;color:var(--body)}
+.ft-grid{display:grid;grid-template-columns:minmax(0,1.45fr) repeat(3,minmax(max-content,1fr));gap:44px 32px}
+.ft-logo img{display:block;width:193px;height:72px}
+.ft .ft-logo{padding:0}
+.ft-brand p{max-width:21rem;margin-top:20px}
+.ft-social{display:flex;gap:12px;margin-top:22px}
+.ft-addr{color:var(--text)}
+.ft .soc{display:grid;padding:0}
+.ft h2{font-size:.875rem;line-height:1.5;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#a3aab4}
+.ft ul{list-style:none;padding:0;margin-top:14px}
+.ft li{padding:8px 0}
+.ft a{display:inline-block;padding:8px 0;color:var(--text);text-decoration:none;transition:var(--ease)}
+.ft li:has(>a){padding:0}
+.ft a:hover{color:var(--accent-text)}
+.ft .ft-quote{display:inline-flex;align-items:center;gap:8px;padding-bottom:4px;border-bottom:1px solid var(--accent-text)}
+.ft-end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;margin-top:clamp(48px,6vw,88px);padding-top:24px;border-top:1px solid var(--border);font-size:1rem;color:#a3aab4}
+@media (max-width:1180px){
+  .ft-grid{grid-template-columns:repeat(3,auto);justify-content:space-between;gap:44px 24px}
+  .ft-brand{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:32px}
+  .ft-brand p,.ft-social{margin-top:0}
+}
+@media (max-width:700px){
+  .ft-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+  .ft-brand{display:block}
+  .ft-brand p,.ft-social{margin-top:20px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#services">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="assets/brand/fcw-logo.svg" alt="Fresh Cut Wheels" width="118" height="44"></a>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#work">Recent work</a>
+    <a href="#process">How it works</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-main" href="tel:+61410553430"><span>Call<span class="num"> 0410 553 430</span></span></a>
+  <button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 17h16"/></svg>
+  </button>
+</header>
+
+<main id="top">
+<section class="hero" id="hero" aria-label="Fresh Cut Wheels">
+  <div class="stage">
+    <div class="media" id="media" aria-hidden="true">
+      <img id="poster" src="assets/images/hero-poster.webp" alt="" width="1536" height="864" fetchpriority="high">
+      <canvas id="heroCanvas"></canvas>
+    </div>
+
+    <div class="shade half" id="shade"></div>
+
+    <div class="beats">
+      <div class="beat high on">
+        <h1><span class="name">Fresh Cut Wheels</span> <span class="head">Kerbed wheels, cut&nbsp;fresh.</span></h1>
+        <p class="sub">Rim repair, wheel straightening and crack repair in Ingleburn, Sydney.</p>
+        <div class="actions"><a class="btn btn-main" data-magnetic href="#contact">Get a Free Quote</a></div>
+      </div>
+      <div class="beat">
+        <div class="model" id="model" aria-hidden="true"><span>BMW</span><span>M4</span></div>
+        <h2 class="lead">From the family SUV to the weekend car.</h2>
+        <p class="sub">Painted, machined and two-tone alloys.</p>
+      </div>
+      <div class="beat">
+        <h2>One kerb is all it takes.</h2>
+        <p class="sub">Gutter rash, scraped edges, buckles and cracks.</p>
+      </div>
+      <div class="beat">
+        <h2>We take it back to a clean edge.</h2>
+        <p class="sub">The damage is repaired first, then the wheel is refinished to match.</p>
+      </div>
+      <div class="beat high">
+        <h2>Ready for yours?</h2>
+        <p class="sub">Tell us what happened to the wheel and we&rsquo;ll price the repair.</p>
+        <div class="actions">
+          <a class="btn btn-main" data-magnetic href="#contact">Get a Free Quote</a>
+          <a class="btn btn-line" href="tel:+61410553430">Call 0410 553 430</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hint" id="hint">Scroll
+      <svg width="14" height="18" viewBox="0 0 14 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 1v15M1.5 10.5 7 16l5.500-5.500"/></svg>
+    </div>
+
+    <div class="loader" id="loader" role="status" aria-label="Loading">
+      <img src="assets/brand/fcw-logo.svg" alt="" width="240" height="90">
+      <div class="bar"><i id="bar"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- Generated clips that illustrate each repair. They are not photos of Fresh Cut Wheels jobs, so never caption them that way. -->
+<section class="repairs" id="repairs" aria-label="Repairs we do">
+  <div class="fix">
+    <div class="clip" style="--x:0%;--mx:10%" aria-hidden="true">
+      <picture><source media="(max-width:760px),(orientation:portrait)" srcset="assets/video/repairs/rash-mobile.webp"><img src="assets/video/repairs/rash-desktop.webp" alt="" width="1600" height="900" loading="lazy"></picture>
+      <video data-clip="rash" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1"></video>
+    </div>
+    <div class="fix-copy"><h2>Gutter rash, smoothed&nbsp;out.</h2><p>Scrapes and gouges are worked back to a clean, even edge.</p></div>
+    <button class="pause" type="button" aria-label="Pause video">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="stop" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/><path class="go" d="M8 5v14l11-7z"/></svg>
+    </button>
+  </div>
+  <div class="fix">
+    <div class="clip" style="--x:45%;--mx:15%" aria-hidden="true">
+      <picture><source media="(max-width:760px),(orientation:portrait)" srcset="assets/video/repairs/buckle-mobile.webp"><img src="assets/video/repairs/buckle-desktop.webp" alt="" width="1600" height="900" loading="lazy"></picture>
+      <video data-clip="buckle" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1"></video>
+    </div>
+    <div class="fix-copy"><h2>Buckled wheel, running&nbsp;true.</h2><p>Shaking at speed? A bent rim could be why. We straighten it.</p></div>
+    <button class="pause" type="button" aria-label="Pause video">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="stop" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/><path class="go" d="M8 5v14l11-7z"/></svg>
+    </button>
+  </div>
+  <div class="fix">
+    <div class="clip" style="--x:0%;--mx:10%" aria-hidden="true">
+      <picture><source media="(max-width:760px),(orientation:portrait)" srcset="assets/video/repairs/crack-mobile.webp"><img src="assets/video/repairs/crack-desktop.webp" alt="" width="1600" height="900" loading="lazy"></picture>
+      <video data-clip="crack" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1"></video>
+    </div>
+    <div class="fix-copy"><h2>Cracked doesn&rsquo;t always mean&nbsp;scrap.</h2><p>We check if it can be repaired safely, and tell you if it can&rsquo;t.</p></div>
+    <button class="pause" type="button" aria-label="Pause video">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="stop" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/><path class="go" d="M8 5v14l11-7z"/></svg>
+    </button>
+  </div>
+  <div class="fix">
+    <div class="clip" style="--x:15%;--mx:35%" aria-hidden="true">
+      <picture><source media="(max-width:760px),(orientation:portrait)" srcset="assets/video/repairs/paint-mobile.webp"><img src="assets/video/repairs/paint-desktop.webp" alt="" width="1600" height="900" loading="lazy"></picture>
+      <video data-clip="paint" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1"></video>
+    </div>
+    <div class="fix-copy"><h2>Painted to match the other&nbsp;three.</h2><p>Colour and finish matched, so the repair doesn&rsquo;t stand out.</p></div>
+    <button class="pause" type="button" aria-label="Pause video">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="stop" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/><path class="go" d="M8 5v14l11-7z"/></svg>
+    </button>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <h2>What&rsquo;s wrong with your wheel?</h2>
+  <p class="intro">Find what you&rsquo;ve noticed, then email us a photo.</p>
+  <ul class="fixes">
+    <li>
+      <img src="assets/images/fix/rim.webp" alt="Dark grey wheel with a marked rim edge, photographed before repair" width="480" height="480" loading="lazy" decoding="async">
+      <div class="fix-body">
+        <h3>Wheel and rim repair</h3>
+        <p>We repair the damaged metal, then refinish the wheel so the edge and face look right again.</p>
+      </div>
+      <ul class="signs" aria-label="Signs of this damage">
+        <li>Gutter rash</li>
+        <li>Scratched or stained faces</li>
+        <li>Peeling paint</li>
+        <li>An earlier repair that didn&rsquo;t last</li>
+      </ul>
+      <a class="step-link" href="mailto:freshcutwheels@outlook.com?subject=Wheel%20repair%20quote&amp;body=Car%20make%20and%20model%3A%0AWheel%20size%20(if%20you%20know%20it)%3A%0AWhat%20happened%3A%0A%0AI%20have%20attached%20photos%20of%20the%20damage.">Email a photo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </li>
+    <li>
+      <img src="assets/images/fix/straighten.webp" alt="Close-up of an alloy wheel rim with a low spot in the edge" width="480" height="480" loading="lazy" decoding="async">
+      <div class="fix-body">
+        <h3>Wheel straightening</h3>
+        <p>A pothole can bend a rim in a spot you can&rsquo;t see from outside the car. We press it back into shape on a hydraulic straightening machine.</p>
+      </div>
+      <ul class="signs" aria-label="Signs of this damage">
+        <li>Shaking at speed</li>
+        <li>A tyre that keeps losing air</li>
+        <li>A bend you can see in the rim</li>
+      </ul>
+      <a class="step-link" href="mailto:freshcutwheels@outlook.com?subject=Wheel%20repair%20quote&amp;body=Car%20make%20and%20model%3A%0AWheel%20size%20(if%20you%20know%20it)%3A%0AWhat%20happened%3A%0A%0AI%20have%20attached%20photos%20of%20the%20damage.">Email a photo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </li>
+    <li>
+      <img src="assets/images/fix/crack.webp" alt="Grey wheel mounted on a tyre machine for checking" width="480" height="480" loading="lazy" decoding="async">
+      <div class="fix-body">
+        <h3>Cracked wheel repair</h3>
+        <p>Some cracks can be repaired and some can&rsquo;t. We check the wheel first. If you think yours is cracked, stop driving on it and call us.</p>
+      </div>
+      <ul class="signs" aria-label="Signs of this damage">
+        <li>A crack you can see</li>
+        <li>A slow leak with no puncture</li>
+        <li>A crack found at a tyre change</li>
+      </ul>
+      <a class="step-link" href="mailto:freshcutwheels@outlook.com?subject=Wheel%20repair%20quote&amp;body=Car%20make%20and%20model%3A%0AWheel%20size%20(if%20you%20know%20it)%3A%0AWhat%20happened%3A%0A%0AI%20have%20attached%20photos%20of%20the%20damage.">Email a photo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </li>
+  </ul>
+</section>
+<section class="sec" id="work">
+  <div class="work-top">
+    <div>
+      <h2>Recent work</h2>
+      <p class="intro">Photos and clips Sam has posted from the workshop.</p>
+    </div>
+    <button class="toggle" id="clips" type="button"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 2h3.5v12H3zM9.500 2H13v12H9.500z"/></svg><span>Pause clips</span></button>
+  </div>
+  <div class="grid" id="grid">
+    <figure class="tile"><img src="assets/images/work/01-probe.webp" alt="Measuring probe touching the face of an alloy wheel" width="640" height="640" loading="lazy" decoding="async"><video data-src="assets/video/work/01-probe.mp4" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true"></video><figcaption>Measuring a wheel</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/02-black-diamond-before.webp" alt="Black and silver five-spoke wheel with scratched, stained spokes" width="720" height="720" loading="lazy" decoding="async"><figcaption>Before</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/03-black-diamond-after.webp" alt="The same five-spoke wheel with a clean face and gloss black paint" width="720" height="720" loading="lazy" decoding="async"><figcaption>After</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/04-paint-match.webp" alt="Paint sample card held against a champagne gold wheel in the same colour" width="720" height="720" loading="lazy" decoding="async"><figcaption>Paint match</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/05-straightening.webp" alt="Bent rim edge under the arm of a wheel straightening machine" width="720" height="720" loading="lazy" decoding="async"><figcaption>Buckled rim</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/06-spray.webp" alt="Painter in a mask spraying a wheel in the booth" width="640" height="640" loading="lazy" decoding="async"><video data-src="assets/video/work/06-spray.mp4" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true"></video><figcaption>In the spray booth</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/07-silver-marked.webp" alt="Silver wheel with three damaged spots marked with red crosses" width="720" height="720" loading="lazy" decoding="async"><figcaption>Damage marked up</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/08-silver-painted.webp" alt="Silver wheel after painting, with yellow masking around it" width="720" height="720" loading="lazy" decoding="async"><figcaption>Fresh silver paint</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/09-set-of-three.webp" alt="Three dark multi-spoke wheels with bright machined faces" width="720" height="720" loading="lazy" decoding="async"><figcaption>Machined faces</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/10-split-spoke.webp" alt="Grey split-spoke wheel with a bright machined face" width="720" height="720" loading="lazy" decoding="async"><figcaption>Two-tone finish</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/11-grey-wheel.webp" alt="Camera moving over a freshly painted dark grey wheel" width="640" height="640" loading="lazy" decoding="async"><video data-src="assets/video/work/11-grey-wheel.mp4" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true"></video><figcaption>Dark grey finish</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/12-grey-face.webp" alt="Silver five-spoke wheel with the tyre fitted" width="720" height="720" loading="lazy" decoding="async"><figcaption>Satin silver</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/13-machined-face.webp" alt="Two-tone wheel on a stand in the workshop during repair" width="640" height="640" loading="lazy" decoding="async"><figcaption>In the workshop</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/14-before-after.webp" alt="Two photos of a black and silver wheel: scraped edge before, clean after" width="720" height="720" loading="lazy" decoding="async"><figcaption>Scraped edge</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/15-hydraulic-arm.webp" alt="Wheel mounted on the straightening machine, seen from the side" width="720" height="720" loading="lazy" decoding="async"><figcaption>Straightening</figcaption></figure>
+    <figure class="tile"><img src="assets/images/work/16-gutter-rash.webp" alt="Photos of one wheel from gouged edge to finished repair" width="640" height="640" loading="lazy" decoding="async"><video data-src="assets/video/work/16-gutter-rash.mp4" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true"></video><figcaption>Gutter rash, repaired</figcaption></figure>
+  </div>
+</section>
+<section class="sec" id="process">
+  <div class="how-pin">
+  <div class="steps-head">
+    <h2>How it works</h2>
+    <p class="intro" style="margin-inline:auto">Four steps from a damaged wheel to a finished one.</p>
+  </div>
+  <div class="track" aria-hidden="true"><i></i><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#f2f3f5"/><circle cx="20" cy="20" r="14.5" fill="#0b0c0e"/><path d="M20 20V7M20 20l12.4-4M20 20l7.6 10.5M20 20l-7.6 10.5M20 20L7.6 16" stroke="#f2f3f5" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="20" r="4.5" fill="#f2f3f5"/><circle cx="20" cy="20" r="1.8" fill="#2f6ea5"/></svg></div>
+  <ol class="steps">
+    <li>
+      <div class="shot"><img src="assets/images/how/photo.jpg" alt="A hand holding a phone to photograph a scraped alloy wheel" width="960" height="720" loading="lazy" decoding="async"><b aria-hidden="true">01</b></div>
+      <h3>Get in touch</h3>
+      <p>Call Sam, or email a few photos of the damage.</p>
+      <a class="step-link" href="mailto:freshcutwheels@outlook.com?subject=Wheel%20repair%20quote&amp;body=Car%20make%20and%20model%3A%0AWheel%20size%20(if%20you%20know%20it)%3A%0AWhat%20happened%3A%0A%0AI%20have%20attached%20photos%20of%20the%20damage.">Email your photos <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </li>
+    <li>
+      <div class="shot chat">
+        <span class="chat-tag">Example</span>
+        <p class="msg">Hi Sam, gutter rash on my front left wheel. Photo attached.</p>
+        <p class="msg">Can you give me a price?</p>
+        <p class="msg reply">Thanks! Here&rsquo;s your free quote. When suits you to drop it off?</p>
+        <b aria-hidden="true">02</b>
+      </div>
+      <h3>Get a free quote</h3>
+      <p>You&rsquo;ll know the price before any work starts.</p>
+    </li>
+    <li>
+      <div class="shot"><img src="assets/images/how/mobile-repair.jpg" alt="A technician repairing the wheel of a car in a home driveway" width="960" height="720" loading="lazy" decoding="async"><b aria-hidden="true">03</b></div>
+      <h3>Drop off or mobile repair</h3>
+      <p>Call ahead to book a time, then bring it to the workshop in Ingleburn. Or ask about mobile repair.</p>
+      <a class="step-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Fresh%20Cut%20Wheels%20Pty%20Ltd%2C%204%2F22%20Lancaster%20St%2C%20Ingleburn%20NSW%202565" target="_blank" rel="noopener">Get directions <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </li>
+    <li>
+      <div class="shot"><img src="assets/images/how/showroom.jpg" alt="A grey sedan with silver alloy wheels driving away from a car showroom" width="960" height="720" loading="lazy" decoding="async"><b aria-hidden="true">04</b></div>
+      <h3>Pick it up</h3>
+      <p>We call you when it&rsquo;s finished. Check the repair with us before you go.</p>
+      <a class="step-link" href="#work">See recent work <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </li>
+  </ol>
+  <div class="actions"><a class="btn btn-main" href="#contact">Get a Free Quote</a></div>
+  </div>
+</section>
+<section class="sec" id="reviews">
+  <div class="rev-head">
+    <h2>What customers say</h2>
+    <div class="rating">
+      <b>4.8</b>
+      <div>
+        <svg class="stars" viewBox="0 0 120 24" role="img" aria-label="4.8 out of 5 stars"><defs><clipPath id="full"><rect width="115.200" height="24"/></clipPath></defs><g fill="currentColor" opacity=".25"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(0 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(24 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(48 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(72 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(96 0)"/></g><g fill="currentColor" clip-path="url(#full)"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(0 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(24 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(48 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(72 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(96 0)"/></g></svg>
+        <span>Google rating <span class="dot">&middot;</span> <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Fresh%20Cut%20Wheels%20Pty%20Ltd%2C%204%2F22%20Lancaster%20St%2C%20Ingleburn%20NSW%202565" target="_blank" rel="noopener">Read all reviews<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></span>
+      </div>
+    </div>
+  </div>
+  <!-- Word for word from the Google Business Profile, December 2026. Six of the five-star reviews. Rating was 4.8 from 18. -->
+  <div class="reviews">
+    <figure class="lead"><svg class="stars" viewBox="0 0 120 24" role="img" aria-label="5 out of 5 stars"><g fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(0 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(24 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(48 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(72 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(96 0)"/></g></svg><blockquote>&ldquo;Excellent work done by Sam on my buckled rim. Day and night difference. He was very helpful in showing me the problem and resolving it.&rdquo;</blockquote><figcaption><strong>Surjith C R</strong><small>Local Guide</small><span class="src"><svg width="17" height="17" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Google Review</span></figcaption></figure>
+    <div class="more">
+      <figure><svg class="stars" viewBox="0 0 120 24" role="img" aria-label="5 out of 5 stars"><g fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(0 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(24 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(48 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(72 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(96 0)"/></g></svg><blockquote>&ldquo;Panel beaters damaged my wheels so I brang it to Fresh Cut to fix them properly instead of having them just touched up, mind you the wheel went in looking horror but Sam and his team made it look brand new as if i just bought it. Couldn&rsquo;t even tell where the damage was it was a smooth and easy process aswell. Definitely trustworthy and would highly recommend&rdquo;</blockquote><figcaption><strong>Mohamed Riyaz</strong><small>Local Guide</small><span class="src"><svg width="17" height="17" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Google Review</span></figcaption></figure>
+      <figure><svg class="stars" viewBox="0 0 120 24" role="img" aria-label="5 out of 5 stars"><g fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(0 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(24 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(48 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(72 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(96 0)"/></g></svg><blockquote>&ldquo;The nicest and professional people. Maserati wheels gloss black absolutely perfect. Highly recommend&rdquo;</blockquote><figcaption><strong>Zach Hiotis</strong><small>Google reviewer</small><span class="src"><svg width="17" height="17" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Google Review</span></figcaption></figure>
+      <figure><svg class="stars" viewBox="0 0 120 24" role="img" aria-label="5 out of 5 stars"><g fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(0 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(24 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(48 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(72 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(96 0)"/></g></svg><blockquote>&ldquo;Sam is prompt in responding to my inquiries and upfront in pricing. Fixed the buckle in my OEM Honda rims quickly. A pleasure to do business with, I recommend him to anyone needing a wheel repaired.&rdquo;</blockquote><figcaption><strong>mj suyo</strong><small>Local Guide</small><span class="src"><svg width="17" height="17" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Google Review</span></figcaption></figure>
+      <figure><svg class="stars" viewBox="0 0 120 24" role="img" aria-label="5 out of 5 stars"><g fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(0 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(24 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(48 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(72 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(96 0)"/></g></svg><blockquote>&ldquo;Sam was amazing to deal with and fixed a very difficult wheel for me, couldn&rsquo;t recommend anywhere else. Great pricing and service&rdquo;</blockquote><figcaption><strong>Jesse James</strong><small>Google reviewer</small><span class="src"><svg width="17" height="17" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Google Review</span></figcaption></figure>
+      <figure><svg class="stars" viewBox="0 0 120 24" role="img" aria-label="5 out of 5 stars"><g fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(0 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(24 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(48 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(72 0)"/><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z" transform="translate(96 0)"/></g></svg><blockquote>&ldquo;Took my wrx in for a wheel repair and am really happy with the service and how the wheel turned out thanks&rdquo;</blockquote><figcaption><strong>Nick</strong><small>Google reviewer</small><span class="src"><svg width="17" height="17" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Google Review</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="sec" id="contact">
+  <h2>Find us in Ingleburn</h2>
+  <p class="intro">For a free quote, call Sam or email photos of the damage.</p>
+  <div class="find">
+    <div class="map">
+      <iframe src="https://www.google.com/maps?q=Fresh%20Cut%20Wheels%20Pty%20Ltd%2C%204%2F22%20Lancaster%20St%2C%20Ingleburn%20NSW%202565&amp;z=15&amp;output=embed" title="Map showing Fresh Cut Wheels at 4/22 Lancaster St, Ingleburn" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <button class="map-open" type="button" onclick="this.previousElementSibling.focus();this.remove()"><span>Click to explore the map</span></button>
+      <div class="map-id"><img src="assets/brand/fcw-logo.svg" alt="" width="86" height="32"><div><strong>Fresh Cut Wheels</strong><span>4/22 Lancaster St, Ingleburn NSW 2565</span></div></div>
+      <div class="map-go">
+        <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=Fresh%20Cut%20Wheels%20Pty%20Ltd%2C%204%2F22%20Lancaster%20St%2C%20Ingleburn%20NSW%202565" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 21 3l-8 18-2-8z"/></svg>Directions in Google Maps</a>
+        <a class="btn btn-line" href="https://maps.apple.com/?address=22%20Lancaster%20Street%2C%20Ingleburn%20NSW%202565%2C%20Australia" target="_blank" rel="noopener">Apple Maps</a>
+      </div>
+    </div>
+    <div class="side">
+      <figure class="shop">
+        <img src="assets/images/team.webp" alt="Five men in FCW shirts standing beside the white Fresh Cut Wheels ute" width="1510" height="776" loading="lazy" decoding="async">
+        <figcaption><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Sam and the team</figcaption>
+      </figure>
+      <ul class="card">
+        <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01"/></svg><div><small>Mobile, call or text</small><strong><a href="tel:+61410553430">0410 553 430</a></strong></div></li>
+        <!-- FCW has no known landline. If Sam has one, it belongs in this row. -->
+        <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><small>Workshop</small><strong>4/22 Lancaster St, Ingleburn</strong></div></li>
+        <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7L22 7"/></svg><div><small>Email</small><strong><a href="mailto:freshcutwheels@outlook.com?subject=Wheel%20repair%20quote&amp;body=Car%20make%20and%20model%3A%0AWheel%20size%20(if%20you%20know%20it)%3A%0AWhat%20happened%3A%0A%0AI%20have%20attached%20photos%20of%20the%20damage.">freshcutwheels@outlook.com</a></strong></div></li>
+        <!-- Hours are from the Google listing (via Calso). Confirm with Sam before launch. -->
+        <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><small>Hours: Mon to Sat, 7am to 5pm. Sunday closed.</small><strong>Call ahead to book a drop-off</strong></div></li>
+        <li class="soc-row">
+          <a class="soc" href="https://www.instagram.com/freshcutwheels/" target="_blank" rel="noopener" aria-label="Fresh Cut Wheels on Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a class="soc" href="https://www.facebook.com/p/Fresh-Cut-Wheels-61564920555380/" target="_blank" rel="noopener" aria-label="Fresh Cut Wheels on Facebook"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a class="link" href="https://www.instagram.com/freshcutwheels/" target="_blank" rel="noopener">@freshcutwheels</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <a class="ft-logo" href="#top"><img src="assets/brand/fcw-logo.svg" alt="Fresh Cut Wheels, back to top" width="193" height="72"></a>
+      <p>Workshop and mobile alloy wheel repair in Ingleburn and South Western Sydney. Straightening, crack repairs and painted wheels.</p>
+      <div class="ft-social">
+        <a class="soc" href="https://www.instagram.com/freshcutwheels/" target="_blank" rel="noopener" aria-label="Fresh Cut Wheels on Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a class="soc" href="https://www.facebook.com/p/Fresh-Cut-Wheels-61564920555380/" target="_blank" rel="noopener" aria-label="Fresh Cut Wheels on Facebook"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h2>Visit</h2>
+      <!-- Same address and unconfirmed hours as the contact section. Change both together. -->
+      <ul>
+        <li class="ft-addr">4/22 Lancaster St<br>Ingleburn NSW 2565</li>
+        <li>Mon to Sat, 7am to 5pm</li>
+        <li>Call ahead to book a drop-off</li>
+        <li><a class="ft-quote" href="https://www.google.com/maps/dir/?api=1&amp;destination=Fresh%20Cut%20Wheels%20Pty%20Ltd%2C%204%2F22%20Lancaster%20St%2C%20Ingleburn%20NSW%202565" target="_blank" rel="noopener">Get directions
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="tel:+61410553430">0410 553 430</a></li>
+        <li><a href="mailto:freshcutwheels@outlook.com">freshcutwheels@outlook.com</a></li>
+        <li><a class="ft-quote" href="sms:+61410553430">Text us a photo for a quote
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul><li><a href="#services">Workshop and mobile repair</a></li><li><a href="#services">Painted wheels</a></li><li><a href="#services">Machined and diamond cut</a></li><li><a href="#services">Buckled and crack repairs</a></li><li><a href="#services">Full refurbishments</a></li><li><a href="#services">Colour change</a></li><li><a href="#services">Caliper painting</a></li></ul>
+    </div>
+  </div>
+  <!-- Add the ABN after the business name once Sam supplies it -->
+  <div class="ft-end"><p>&copy; 2027 Fresh Cut Wheels &middot; Ingleburn, Sydney</p><p>The map on this page is provided by Google Maps, which may set its own cookies.</p><p>Website concept by Aigentic Campaign</p></div>
+</footer>
+<div class="noise" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var root = document.documentElement;
+  var nav = $('nav');
+
+  function onScroll() { nav.classList.toggle('solid', window.scrollY > 40); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Menu on small screens
+  var menu = $('menu');
+  function setMenu(open) {
+    nav.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', open);
+  }
+  menu.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+  $('links').addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', function (e) { if (!nav.contains(e.target)) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); }
+  });
+
+  // Static hero for reduced motion, data saver, low-memory devices, or if GSAP is blocked
+  var conn = navigator.connection || {};
+  var isStatic = window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    conn.saveData || /2g/.test(conn.effectiveType || '') ||
+    (navigator.deviceMemory && navigator.deviceMemory <= 2) ||
+    !window.gsap || !window.ScrollTrigger;
+  if (isStatic) {
+    $('poster').src = 'assets/images/hero-still.webp';
+    nav.classList.add('solid');
+    window.removeEventListener('scroll', onScroll);
+    return;
+  }
+
+  root.classList.add('pinned');
+  gsap.registerPlugin(ScrollTrigger);
+
+  var LAST = 22;       // seconds of footage used: the car is still after this
+  var JOIN = 26 / 12;  // footage time that matches the final frame, where the reverse begins
+  var stacked = window.matchMedia('(max-width:760px),(orientation:portrait)');
+  var small = stacked.matches || Math.min(window.innerWidth, window.innerHeight) < 600;
+  // Only one set is ever requested. Fast camera moves use extra frames from the "-moves" folder.
+  var set = small
+    ? { dir: 'mobile', fps: 8, moveStep: 2, video: 'hero-mobile.mp4' }
+    : { dir: 'desktop', fps: 12, moveStep: 1, video: 'hero-desktop.mp4' };
+  var MOVES = [[0, 65], [426, 480], [600, 660]]; // source frame numbers at 30fps
+  function pad(n) { return String(n).padStart(4, '0'); }
+  var list = []; // { t: footage seconds, src }
+  for (var n = 0; n / set.fps <= LAST; n++) {
+    var at = n / set.fps;
+    if (!MOVES.some(function (m) { return at * 30 >= m[0] - .5 && at * 30 <= m[1] + 1; }))
+      list.push({ t: at, src: set.dir + '/frame-' + pad(n + 1) + '.jpg' });
+  }
+  MOVES.forEach(function (m) {
+    for (var f = m[0]; f <= m[1]; f += set.moveStep) list.push({ t: f / 30, src: set.dir + '-moves/m-' + pad(f) + '.jpg' });
+  });
+  list.sort(function (a, b) { return a.t - b.t; });
+
+  var media = $('media'), canvas = $('heroCanvas'), ctx = canvas.getContext('2d');
+  var frames = new Array(list.length);
+  var state = { t: 0 };
+  var video = null, drawn = null, want = -1;
+
+  // Horizontal centre of the subject over time, so narrow screens keep the wheel in view
+  var FOCUS = [[0, .54], [1, .54], [1.5, .6], [2.1, .66], [14.5, .66], [16, .74], [19.8, .74], [21, .7], [21.5, .66]];
+  function focusAt(t) {
+    for (var i = 1; i < FOCUS.length; i++) {
+      if (t <= FOCUS[i][0]) {
+        var a = FOCUS[i - 1], b = FOCUS[i];
+        return a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0]);
+      }
+    }
+    return FOCUS[FOCUS.length - 1][1];
+  }
+
+  function indexAt(t) {
+    var lo = 0, hi = list.length - 1;
+    while (lo < hi) { var mid = (lo + hi + 1) >> 1; if (list[mid].t <= t + .001) lo = mid; else hi = mid - 1; }
+    return lo;
+  }
+  // The footage cuts to a new car on each whole second from 3 to 12
+  function shotAt(t) { t = Math.floor(t + .001); return t < 3 ? 0 : Math.min(t, 12); }
+  // Closest loaded frame, but never one that shows a different car
+  function nearest(i) {
+    var shot = shotAt(list[i].t);
+    for (var d = 0; d < list.length; d++) {
+      var a = list[i - d], b = list[i + d];
+      var inA = a && shotAt(a.t) === shot, inB = b && shotAt(b.t) === shot;
+      if (inA && frames[i - d]) return frames[i - d];
+      if (inB && frames[i + d]) return frames[i + d];
+      if (!inA && !inB) return null;
+    }
+    return null;
+  }
+
+  function draw() {
+    var t = state.t;
+    if (video) {
+      if (video.readyState > 0 && !video.seeking) video.currentTime = t;
+      return;
+    }
+    var i = indexAt(t), img = nearest(i);
+    if (!img) { want = i; return; }
+    if (img === drawn) return;
+    drawn = img;
+    var W = canvas.width, H = canvas.height, iw = img.naturalWidth, ih = img.naturalHeight;
+    var r = Math.max(W / iw, H / ih);
+    // Tall screens start wide enough to show the whole car, then close in to fill the frame
+    var whole = W / (iw * .68);
+    if (whole < r) {
+      var k = Math.min(1, t / 2);
+      r = whole + (r - whole) * k * k * (3 - 2 * k);
+    }
+    var w = iw * r, h = ih * r;
+    // Opening shot: line up the tail of the car with the right edge so none of it is cut off
+    var focus = t < 1 ? (.9 - W / (2 * w)) * (1 - t) + focusAt(t) * t : focusAt(t);
+    var x = Math.min(0, Math.max(W - w, W / 2 - w * focus));
+    var gap = Math.max(0, H - h), y = (H - h) / 2;
+    if (gap) {
+      y += Math.min(gap / 2, nav.offsetHeight / 2 * H / media.clientHeight);
+      ctx.fillStyle = '#000';
+      ctx.fillRect(0, 0, W, H);
+    }
+    ctx.drawImage(img, x, y, w, h);
+    if (gap) { // melt the picture edges into the black around them
+      fade(y - 1, h * .3, true);
+      fade(y + h * .8, h * .2 + 1, false);
+    }
+    function fade(top, height, fromTop) {
+      var g = ctx.createLinearGradient(0, top, 0, top + height);
+      g.addColorStop(fromTop ? 0 : 1, 'rgba(0,0,0,1)');
+      g.addColorStop(fromTop ? .4 : .9, 'rgba(0,0,0,' + (fromTop ? 1 : .9) + ')'); // hides the studio ceiling light
+      g.addColorStop(fromTop ? 1 : 0, 'rgba(0,0,0,0)');
+      ctx.fillStyle = g;
+      ctx.fillRect(0, top, W, height);
+    }
+  }
+
+  // Explicit pixel and style sizes. The bitmap matches the source frame height, so no detail is lost or invented.
+  function resize() {
+    var w = media.clientWidth, h = media.clientHeight, srcH = small ? 720 : 864;
+    var k = Math.max(1, Math.min(srcH / h, 1536 / w * (small ? 2 : 1)));
+    canvas.width = Math.round(w * k);
+    canvas.height = Math.round(h * k);
+    canvas.style.width = w + 'px';
+    canvas.style.height = h + 'px';
+    drawn = null;
+    draw();
+  }
+  window.addEventListener('resize', resize);
+  resize();
+
+  // Load one frame per second of footage first, then the opening move, then fill the gaps
+  var queue = [], seen = {};
+  function add(i) { if (!seen[i]) { seen[i] = 1; queue.push(i); } }
+  for (var sec = 0; sec <= LAST; sec++) add(indexAt(sec));
+  var coarse = queue.length, settled = 0, failed = 0, ready = false;
+  list.forEach(function (f, i) { if (f.t < 2.3) add(i); });
+  [4, 2, 1].forEach(function (s) { for (var i = 0; i < list.length; i += s) add(i); });
+
+  function reveal() {
+    if (ready) return;
+    ready = true;
+    $('loader').classList.add('done');
+    root.classList.add('live');
+  }
+  function useVideo() {
+    if (video) return;
+    video = document.createElement('video');
+    video.muted = true; video.playsInline = true; video.preload = 'auto';
+    video.addEventListener('loadeddata', function () { canvas.style.display = 'none'; draw(); reveal(); });
+    video.addEventListener('seeked', function () {
+      if (Math.abs(video.currentTime - state.t) > .06) draw();
+    });
+    video.addEventListener('error', reveal); // poster stays visible
+    media.appendChild(video);
+    // Loaded as a blob so seeking works even on hosts without range requests
+    fetch('assets/video/' + set.video)
+      .then(function (res) { if (!res.ok) throw new Error('video ' + res.status); return res.blob(); })
+      .then(function (blob) { video.src = URL.createObjectURL(blob); })
+      .catch(reveal);
+  }
+  function next() {
+    if (!queue.length || video) return;
+    // If the shot on screen has nothing loaded yet, fetch it next
+    var jump = queue.indexOf(want);
+    var i = jump > 0 ? queue.splice(jump, 1)[0] : queue.shift(), img = new Image();
+    want = -1;
+    function done(ok) {
+      settled++;
+      if (ok) { frames[i] = img; draw(); } else failed++;
+      if (!ready) {
+        $('bar').style.transform = 'scaleX(' + Math.min(1, settled / coarse) + ')';
+        if (settled >= coarse) { if (failed > coarse / 2) useVideo(); else reveal(); }
+      }
+      next();
+    }
+    img.onload = function () { done(true); };
+    img.onerror = function () { done(false); };
+    img.src = 'assets/frames/' + list[i].src;
+  }
+  for (var c = 0; c < 8; c++) next();
+  setTimeout(reveal, 8000); // never trap the visitor behind the loader
+
+  // One scroll timeline. Each row plays a stretch of footage over a share of the scroll,
+  // so fast camera moves get more distance and steady shots get less.
+  var PLAN = [
+    [0, 0, 1],        // hold on the full car
+    [0, 2.2, 5.5],    // push in to the wheel
+    [2.2, 3, .8],
+    [3, 12, 7.6],     // nine cars
+    [12, 14.2, 2.4],  // damage
+    [14.2, 16, 2.6],  // zoom to the damage
+    [16, 20, 3.8],    // repair sweep
+    [20, 22, 2.8],    // pull back to the wheel
+    [JOIN, 0, 5],     // opening shot reversed, back to the full car
+    [0, 0, 1.6]       // hold, then release
+  ];
+  var tl = gsap.timeline({
+    defaults: { ease: 'none' },
+    scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom bottom', scrub: .5 },
+    onUpdate: update
+  });
+  var pos = 0, starts = PLAN.map(function (p) {
+    tl.fromTo(state, { t: p[0] }, { t: p[1], duration: p[2], immediateRender: false }, pos);
+    pos += p[2];
+    return pos - p[2];
+  });
+  var REVERSE = 8; // row of PLAN where the closing move starts
+  function when(t) { // scroll position of a footage time, first pass only
+    for (var i = 1; i < REVERSE; i++) if (t <= PLAN[i][1]) return starts[i] + (t - PLAN[i][0]) / (PLAN[i][1] - PLAN[i][0]) * PLAN[i][2];
+  }
+  // Copy switches on and off whole. It is never left half faded if scrolling stops.
+  var SHOW = [
+    [-1, when(1.15)],
+    [when(3), when(11.9)],
+    [when(12.15), when(15.9)],
+    [when(16.3), when(21.6)],
+    [starts[REVERSE] + 2.8, Infinity]
+  ];
+  var SHADE = ['half', 'on', 'on', 'on', 'half'];
+  var MODELS = [['BMW', 'M4'], ['Tesla', 'Model Y'], ['Ford', 'Ranger Raptor'], ['Toyota', 'RAV4'], ['VW', 'Golf R'], ['Mazda', 'CX-5'], ['BYD', 'Sealion 7'], ['Mercedes-AMG', 'C63'], ['Audi', 'RS6']];
+  var beats = gsap.utils.toArray('.beat'), model = $('model').children, beatOn = 0, modelOn = 0;
+  function update() {
+    draw();
+    var p = tl.time(), b = -1;
+    SHOW.forEach(function (s, i) { if (p >= s[0] && p < s[1]) b = i; });
+    if (b !== beatOn) {
+      beatOn = b;
+      beats.forEach(function (el, i) { el.classList.toggle('on', i === b); });
+      $('shade').className = 'shade ' + (SHADE[b] || '');
+    }
+    $('hint').classList.toggle('off', p > .6);
+    var m = shotAt(state.t) - 3;
+    if (m >= 0 && m < MODELS.length && m !== modelOn) {
+      modelOn = m;
+      model[0].textContent = MODELS[m][0];
+      model[1].textContent = MODELS[m][1];
+    }
+  }
+
+  // Magnetic primary button, mouse only
+  if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    document.querySelectorAll('[data-magnetic]').forEach(function (b) {
+      b.addEventListener('mousemove', function (e) {
+        var r = b.getBoundingClientRect();
+        b.style.transform = 'translate(' + (e.clientX - r.left - r.width / 2) * .2 + 'px,' + (e.clientY - r.top - r.height / 2) * .3 + 'px)';
+      });
+      b.addEventListener('mouseleave', function () { b.style.transform = ''; });
+    });
+  }
+})();
+</script>
+<script>
+// Repair clips: load the one on screen and the next, play only what can be seen
+(function () {
+  var wrap = document.getElementById('repairs');
+  var panels = [].slice.call(wrap.querySelectorAll('.fix'));
+  var videos = panels.map(function (p) { return p.querySelector('video'); });
+  var narrow = window.matchMedia('(max-width:760px),(orientation:portrait)');
+  var conn = navigator.connection || {};
+  var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches || !!conn.saveData;
+  var queued = false;
+
+  function load(v) {
+    var src = 'assets/video/repairs/' + v.dataset.clip + (narrow.matches ? '-mobile' : '-desktop') + '.mp4';
+    if (v.getAttribute('src') === src) return;
+    v.classList.remove('ready');
+    v.src = src;
+  }
+  function check() {
+    queued = false;
+    var h = window.innerHeight;
+    var tops = panels.map(function (p) { return p.getBoundingClientRect().top; });
+    var end = wrap.getBoundingClientRect().bottom;
+    videos.forEach(function (v, i) {
+      // A pinned panel is hidden once the next one has slid fully over it
+      var covered = i < panels.length - 1 && tops[i + 1] <= tops[i] + 1;
+      var seen = tops[i] < h && end > 0 && tops[i] + panels[i].offsetHeight > 0 && !covered;
+      var near = tops[i] < h * 2 && end > 0 && !covered;
+      if (near && !paused) load(v);
+      if (seen && !paused) {
+        if (v.paused) { var go = v.play(); if (go) go.catch(function () {}); }
+      } else if (!v.paused) v.pause();
+    });
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(check); } }
+  function setPaused(value) {
+    paused = value;
+    wrap.classList.toggle('off', paused);
+    wrap.querySelectorAll('.pause').forEach(function (b) { b.setAttribute('aria-label', paused ? 'Play video' : 'Pause video'); });
+    check();
+  }
+  videos.forEach(function (v) {
+    v.muted = true;
+    v.addEventListener('playing', function () { v.classList.add('ready'); }); // the still shows until then
+  });
+  wrap.addEventListener('click', function (e) { if (e.target.closest('.pause')) setPaused(!paused); });
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  setPaused(paused);
+})();
+</script>
+<script>
+/* the moving tiles in Recent work */
+(function () {
+  var videos = [].slice.call(document.querySelectorAll('#grid video'));
+  var button = document.getElementById('clips');
+  var conn = navigator.connection || {};
+  var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches || !!conn.saveData;
+  var seen = new Set();
+  function play(v) {
+    if (!v.src) v.src = v.dataset.src; // nothing loads until the tile is near the screen
+    var go = v.play();
+    if (go) go.catch(function () {});
+  }
+  function update() {
+    videos.forEach(function (v) { if (!paused && seen.has(v)) play(v); else v.pause(); });
+    button.querySelector('span').textContent = paused ? 'Play clips' : 'Pause clips';
+    button.querySelector('path').setAttribute('d', paused ? 'M4 2l10 6-10 6z' : 'M3 2h3.500v12H3zM9.500 2H13v12H9.500z');
+  }
+  videos.forEach(function (v) {
+    v.muted = true;
+    v.addEventListener('playing', function () { v.classList.add('ready'); }); // the still shows until then
+  });
+  button.addEventListener('click', function () { paused = !paused; update(); });
+  if ('IntersectionObserver' in window) {
+    var watch = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+      update();
+    }, { rootMargin: '100px 0px' });
+    videos.forEach(function (v) { watch.observe(v); });
+  }
+  update();
+})();
+</script>
+<script>
+/* How it works: the cards arrive from the right and the wheel rolls with them.
+   Without this script, or with reduced motion, all four simply show. */
+(function(){
+  var sec=document.getElementById('process');if(!sec||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var pin=sec.querySelector('.how-pin'),track=sec.querySelector('.track'),cards=[].slice.call(sec.querySelectorAll('.steps li'));
+  var wide=matchMedia('(min-width:1181px)'),pinned=false,queued=0,io=null,size='';
+  function nav(){return parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav'))||88}
+  function clamp(v){return Math.max(0,Math.min(1,v))}
+  /* how far past the pin point the page must be before card k has fully arrived */
+  function arrives(k,extra){return k?extra*((k-1)/3+.25):0}
+  function setup(){
+    size=innerWidth+'x'+innerHeight;
+    if(io){io.disconnect();io=null}
+    cards.forEach(function(c){c.style.translate='';c.style.opacity='';c.classList.remove('in')});
+    sec.classList.remove('how-slide');
+    pinned=false;
+    if(wide.matches){
+      sec.classList.add('how-on');
+      var first=pin.firstElementChild,last=pin.lastElementChild;
+      /* only pin when the whole section fits on the screen */
+      pinned=last.offsetTop+last.offsetHeight-first.offsetTop<=innerHeight-nav();
+    }
+    sec.classList.toggle('how-on',pinned);
+    if(!pinned&&'IntersectionObserver' in window){
+      sec.classList.add('how-slide');
+      io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+      cards.forEach(function(c){io.observe(c)});
+    }
+    update();
+  }
+  function update(){
+    queued=0;var h=innerHeight,p;
+    if(pinned){
+      var extra=sec.offsetHeight-pin.offsetHeight,y=nav()-sec.getBoundingClientRect().top,sum=0;
+      cards.forEach(function(c,k){
+        /* card 1 arrives as the section comes up; 2 to 4 arrive while it is held, with a pause after each */
+        var t=clamp(k?(y-extra*((k-1)/3+.08))/(extra*.17):(y+.55*h)/(.5*h)),e=1-Math.pow(1-t,3);
+        c.style.translate=((1-e)*(innerWidth-c.offsetLeft))+'px 0';
+        c.style.opacity=t>0?1:0;
+        sum+=e;
+      });
+      p=sum/cards.length;
+    }else p=clamp((h*.9-track.getBoundingClientRect().top)/(h*.6));
+    track.style.setProperty('--p',p.toFixed(3));
+  }
+  function queue(){if(!queued)queued=requestAnimationFrame(update)}
+  addEventListener('scroll',queue,{passive:true});
+  addEventListener('resize',function(){
+    /* a phone's address bar changes the height: do not replay the cards for that */
+    if(innerWidth+'x'+innerHeight!==size&&(wide.matches||pinned||innerWidth!==parseInt(size,10)))setup();else queue();
+  });
+  /* keyboard: bring a card in before its link takes focus */
+  sec.addEventListener('focusin',function(e){
+    if(!pinned)return;var k=cards.indexOf(e.target.closest('li'));if(k<0)return;
+    var y=nav()-sec.getBoundingClientRect().top,need=arrives(k,sec.offsetHeight-pin.offsetHeight);
+    if(y<need)scrollBy({top:need-y,behavior:'instant'});
+  });
+  setup();
+  if(document.fonts)document.fonts.ready.then(setup);
+})();
+</script>
+</body>
+</html>
